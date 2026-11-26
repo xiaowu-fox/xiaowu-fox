@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Xiaowu1688169/Xiaowu1688169** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🐱 喵～欢迎光临我的小角落
 
-Here are some ideas to get you started:
+### 一只爱写代码、爱折腾的小可爱 ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 👋 关于我
+
+- 🌱 喜欢把有趣的想法做成能跑的小工具
+- 🐈‍⬛ 养了一只叫「柒嘿」的桌面黑猫，天天陪我敲键盘
+- ☕ 代码和咖啡，是快乐源泉
+- 🎨 也喜欢捣鼓界面设计和可爱的东西
+
+## 🐈‍⬛ 我的项目
+
+### 「柒嘿」黑色打字猫
+
+> 一只会陪你打字、动鼠标的桌面宠物
+
+**[👉 点我去看看 / 下载](https://github.com/Xiaowu1688169/qihei-typing-cat)**
+
+- ⌨️ 你敲键盘，它就挥爪，动作带预备、挤压和回弹，快打慢打都自然
+- 🖱️ 你点鼠标，它就按住鼠标
+- 😴 久了不理它，它会打瞌睡
+- 📦 提供安装器和免安装绿色版
+
+## 🛠️ 技术栈
+
+- **编程语言**：C#、Python、JavaScript
+- **桌面开发**：.NET Framework、WPF、GDI+ 绘图
+- **前端基础**：HTML、CSS
+- **工具**：Git、Visual Studio
+
+---
+
+<div align="center">
+
+🐾 感谢你看到这里，祝你今天也有好心情～ 🐾
+
+</div>
