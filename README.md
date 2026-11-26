@@ -1,6 +1,7 @@
 <div align="center">
 
-# Hi, I'm Xiaowu · 
+# Hi, I'm Xiaowu · 你好，我是小吴
+
 **Developer / 开发者 — Build it, ship it.**
 
 </div>
@@ -20,7 +21,7 @@
 A desktop pet that types and clicks right along with you.
 一只陪你打字、动鼠标的桌面宠物。
 
-**[View Project / 查看项目](https://github.com/Xiaowu1688169/qihei-typing-cat)**
+**[View Project / 查看项目](https://github.com/xiaowu-fox/qihei-typing-cat)**
 
 - Strike the keys with natural, responsive motion when you type / 敲键盘时同步挥爪，动作自然、响应迅速
 - Press along on every mouse click / 点击鼠标时同步按压
