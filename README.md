@@ -1,44 +1,44 @@
 <div align="center">
 
-# 🐱 喵～欢迎光临我的小角落
+# Hi, I'm Xiaowu1688169 · 你好，我是 Xiaowu1688169
 
-### 一只爱写代码、爱折腾的小可爱 ✨
+**Developer / 开发者 — Build it, ship it.**
 
 </div>
 
 ---
 
-## 👋 关于我
+## About / 关于
 
-- 🌱 喜欢把有趣的想法做成能跑的小工具
-- 🐈‍⬛ 养了一只叫「柒嘿」的桌面黑猫，天天陪我敲键盘
-- ☕ 代码和咖啡，是快乐源泉
-- 🎨 也喜欢捣鼓界面设计和可爱的东西
+- Turn ideas into real, working software / 把想法落地为能跑的软件
+- Build desktop apps and tools independently / 独立开发桌面应用与工具
+- Care about code quality and real user experience / 关注代码质量与实际体验
 
-## 🐈‍⬛ 我的项目
+## Projects / 项目
 
-### 「柒嘿」黑色打字猫
+### Qihei Typing Cat / 柒嘿 · 黑色打字猫
 
-> 一只会陪你打字、动鼠标的桌面宠物
+A desktop pet that types and clicks right along with you.
+一只陪你打字、动鼠标的桌面宠物。
 
-**[👉 点我去看看 / 下载](https://github.com/Xiaowu1688169/qihei-typing-cat)**
+**[View Project / 查看项目](https://github.com/Xiaowu1688169/qihei-typing-cat)**
 
-- ⌨️ 你敲键盘，它就挥爪，动作带预备、挤压和回弹，快打慢打都自然
-- 🖱️ 你点鼠标，它就按住鼠标
-- 😴 久了不理它，它会打瞌睡
-- 📦 提供安装器和免安装绿色版
+- Strike the keys with natural, responsive motion when you type / 敲键盘时同步挥爪，动作自然、响应迅速
+- Press along on every mouse click / 点击鼠标时同步按压
+- Idle detection with a sleep state / 闲置检测，自动进入睡眠
+- Both installer and portable builds available / 提供安装版与免安装绿色版
 
-## 🛠️ 技术栈
+## Tech Stack / 技术栈
 
-- **编程语言**：C#、Python、JavaScript
-- **桌面开发**：.NET Framework、WPF、GDI+ 绘图
-- **前端基础**：HTML、CSS
-- **工具**：Git、Visual Studio
+- Languages / 语言：C#、Python、JavaScript
+- Desktop / 桌面：.NET Framework、WPF、GDI+
+- Frontend / 前端：HTML、CSS
+- Tools / 工具：Git、Visual Studio
 
 ---
 
 <div align="center">
 
-🐾 感谢你看到这里，祝你今天也有好心情～ 🐾
+**Keep building. / 持续造东西。**
 
 </div>
