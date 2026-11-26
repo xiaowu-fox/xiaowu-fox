@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Xiaowu1688169 · 
+# Hi, I'm Xiaowu · 
 **Developer / 开发者 — Build it, ship it.**
 
 </div>
